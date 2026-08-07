@@ -23,7 +23,7 @@ Secondary ROI 不依賴是否找到 alpha：即使結論是 weak 或 rejected，
 
 目前階段維持單一 public repo，不建立獨立的 private alpha repo。未來只有在研究出現具體 economic value 證據（例如穩定的 out-of-sample 表現、成本後仍有效、跨 regime robustness，且 paper/live trading 仍成立）時，才個別判斷哪些細節需要暫不公開。
 
-永遠不公開 API keys、credentials、tokens、私人財務資訊、broker account 資訊，或有授權限制、不可再散布的 market data。公開前請檢查 `docs/publication-and-data-policy.md`。
+永遠不公開 API keys、credentials、tokens、私人財務資訊、broker account 資訊，或有授權限制、不可再散布的 market data。
 
 ## Repo map
 

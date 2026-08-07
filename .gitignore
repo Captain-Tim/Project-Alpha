@@ -3,9 +3,4 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 *.pyc
-data/raw/*
-data/processed/*
-!data/README.md
-!data/raw/.gitkeep
-!data/processed/.gitkeep
 outputs/generated/
