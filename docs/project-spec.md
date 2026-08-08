@@ -1,18 +1,22 @@
-# Beginner-friendly Quant Research Mini Project
+# Beginner-Friendly Quant Research Mini Projects
 
-完成一個規模受控、可重現、允許 AI 輔助的量化研究 mini-project。重點是學會完整研究循環，而不是第一個專案就追求複雜模型或最大化績效。
+Each mini-project is a small, reproducible exercise for practising quantitative research skills. It is not a contest to find alpha or to maximise a backtest result.
 
-研究流程至少涵蓋：
+## Learning approach
 
-1. hypothesis
-2. data
-3. backtest
-4. transaction costs
-5. train/test separation
-6. robustness
-7. risk
-8. conclusion
+Start with the simplest version that can answer the question honestly. Introduce new concepts only when they solve a real problem in the current project. Increase difficulty gradually across later projects.
 
-研究問題、資料來源、baseline、成功與失敗標準應在看結果前寫下。第一個專案應優先選擇容易理解、容易解釋、可重跑的規則，並在結果中區分資料支持的結論、未解決問題與下一步。
+## Minimum research cycle
 
-完成標準是可重現且能說清楚，不是一定賺錢。
+1. Define a falsifiable hypothesis and a baseline.
+2. Inspect and document the data.
+3. Build a backtest with realistic information and execution timing.
+4. Include a simple transaction-cost assumption.
+5. Separate development from final evaluation.
+6. Check a small number of pre-defined robustness cases.
+7. Explain risk, limitations, and uncertainty.
+8. Record the research conclusion and the skills practised.
+
+## What success means
+
+A project is successful when its work can be reproduced and explained, even if the hypothesis is rejected or the result is inconclusive. The lasting output is improved judgement and reusable skills in problem definition, data work, testing, validation, risk analysis, and communication.

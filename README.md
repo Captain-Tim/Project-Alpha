@@ -12,10 +12,10 @@ The work here connects statistics, mathematics, research methodology, data engin
 
 ## Expected return on investment
 
-- **Primary ROI:** learn how to assess whether an apparent market edge is real.
-- **Secondary ROI:** build durable quantitative research skills and habits.
+- **Primary ROI:** build durable, transferable quantitative research skills and habits.
+- **Secondary ROI:** learn how to assess whether an apparent market edge is real.
 
-The secondary ROI matters even when a hypothesis produces weak results or is rejected. A careful negative result is still useful progress.
+Every mini-project is skills-first. It is successful when it leaves behind a reliable research process, clearer judgement, and skills that can be reused in later work. Finding alpha is a possible research result, not the sole goal or a requirement for success. A careful negative result is useful progress.
 
 ## Public by default
 
@@ -25,7 +25,7 @@ Never commit secrets or sensitive information, including API keys, credentials, 
 
 ## Repository map
 
-- `docs/`: project guidance, research principles, AI usage policy, and the quant-fit assessment.
+- `docs/`: project guidance, research principles, and AI usage policy.
 - `mini-projects/`: self-contained research projects, each with its own documentation and retrospective.
 - `learning-notes/`: study notes on statistics, probability, time series, portfolio theory, and market microstructure.
 - `common/`: shared templates, conventions, and reusable project resources.

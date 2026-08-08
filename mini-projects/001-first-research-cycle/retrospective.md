@@ -12,20 +12,24 @@ TBD
 
 TBD
 
-## Mistakes / biases discovered
+## Mistakes or biases discovered
 
 TBD
 
-## Final conclusion
+## Final research conclusion
 
-Choose one when complete: `accepted` / `weak` / `rejected`.
-
-TBD
-
-## Lessons learned
+Choose one when complete: `supported`, `inconclusive`, or `rejected`.
 
 TBD
 
-## What should change in the next research cycle
+## Skills practised
+
+TBD
+
+## What I can now explain in my own words
+
+TBD
+
+## Next skill to strengthen
 
 TBD

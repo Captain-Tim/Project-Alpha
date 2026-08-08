@@ -2,15 +2,25 @@
 
 ## Status
 
-Not started.
+Design pending.
 
 ## Purpose
 
-完成第一個 beginner-friendly Quant Research Mini Project，練習從 hypothesis 到 conclusion 的完整研究循環。研究題目與資料方案尚未決定，不在初始化階段預先產生研究結論。
+Mini Project 001 is the first skills-first quantitative research exercise in Project Alpha. Its goal is to practise one complete research cycle, from a simple hypothesis to an honest conclusion. It does not need to find alpha to be successful.
+
+## Learning approach
+
+Start with a small, easy-to-explain problem and introduce one new concept only when it is needed. The project should prioritise correct timing, clear reasoning, and reproducibility over sophisticated models or broad scope.
+
+## Success criteria
+
+- The research question, data, rule, and limitations are documented.
+- The analysis can be rerun and explained in plain language.
+- The retrospective records both the research result and the skills practised.
 
 ## Project layout
 
-- `notebooks/`：探索與研究敘事。
-- `src/`：本專案使用的程式碼。
-- `results/`：圖表、摘要與研究輸出。
-- `retrospective.md`：完成後記錄方法論反思。
+- `notebooks/`: exploration and research narrative.
+- `src/`: project-specific code.
+- `results/`: plots, tables, and research outputs.
+- `retrospective.md`: conclusions, limitations, and learning reflection.
