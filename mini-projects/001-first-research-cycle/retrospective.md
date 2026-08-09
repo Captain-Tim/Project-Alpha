@@ -22,14 +22,18 @@ Choose one when complete: `supported`, `inconclusive`, or `rejected`.
 
 TBD
 
-## Skills practised
+## Skill evidence and review
 
-TBD
+Complete one row for every skill submitted for review. `Pending review` is not a pass. Do not record Project Ygg progress here.
 
-## What I can now explain in my own words
+| Skill | Evidence link or location | Self-assessment | Review result | Review notes |
+|---|---|---|---|---|
+| Skill ID and name | Notebook section, source file, result, or note | Why this evidence meets the skill | Pending review, Verified, or revision needed | Filled in during review |
 
-TBD
+## What I can now explain
+
+Explain the most important research judgement from this project in plain language. Include one limitation or uncertainty that remains.
 
 ## Next skill to strengthen
 
-TBD
+Name one skill from the map that remains pending, needs revision, or should be practised again in a different project. State the evidence that the next project should produce.

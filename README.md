@@ -25,7 +25,7 @@ Never commit secrets or sensitive information, including API keys, credentials, 
 
 ## Repository map
 
-- `docs/`: project guidance, research principles, and AI usage policy.
+- `docs/`: project guidance, the quant research skill map, research principles, and AI usage policy.
 - `mini-projects/`: self-contained research projects, each with its own documentation and retrospective.
 - `learning-notes/`: study notes on statistics, probability, time series, portfolio theory, and market microstructure.
 - `common/`: shared templates, conventions, and reusable project resources.
@@ -34,3 +34,5 @@ Never commit secrets or sensitive information, including API keys, credentials, 
 ## Working principle
 
 Focus on building a reliable research process before chasing an edge.
+
+The [quant research skill map](docs/quant-research-skill-map.md) defines the skills that mini-projects practise and submit for review.
