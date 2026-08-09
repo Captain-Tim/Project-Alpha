@@ -2,7 +2,7 @@
 
 ## Status
 
-Design pending.
+Design approved. Implementation not started.
 
 ## Purpose
 
