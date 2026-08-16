@@ -10,6 +10,22 @@ trading result.
 Read `design.md` before each stage. Do not change its fixed rule, dates, or
 cost assumption after inspecting final-test results.
 
+## Stage checkpoints
+
+After each stage, update `learning-log.md` before moving on. Keep each entry
+short and record:
+
+- what the stage completed;
+- learner feedback on difficulty, length, pace, and remaining confusion;
+- coach feedback on demonstrated understanding and missing background.
+
+Keep one `Current handoff` section at the end of `learning-log.md`. Replace
+that section after each stage so it always states the latest project status
+and the next small action. Do not keep a separate handoff inside each stage.
+
+The learning log supports teaching adjustments and future-session continuity.
+It is not a final retrospective or proof that a skill has passed review.
+
 ## Stage 1: Freeze the research plan
 
 Create `research-plan.md` before downloading or analysing data. Copy these
